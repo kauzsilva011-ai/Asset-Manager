@@ -1,0 +1,145 @@
+Create a high-converting, mobile-first landing page for a Brazilian skincare product called "Amazolé Dark Spot Remover".
+
+GOAL:
+The main goal is to convert visitors into WhatsApp leads. Every CTA button must redirect to WhatsApp with a pre-filled message.
+
+TARGET AUDIENCE:
+Women and men aged 18–45 who suffer from dark spots, acne marks, melasma, or uneven skin tone.
+
+LANGUAGE:
+Portuguese (Brazil)
+
+DESIGN STYLE:
+
+- Clean, modern, beauty/skincare aesthetic
+- Soft colors (white, light beige, soft pink)
+- Smooth sections, rounded buttons
+- Mobile-first optimized
+- Fast loading
+
+STRUCTURE:
+
+1. HERO SECTION (Above the fold)
+
+- Strong headline:
+  "Elimine Manchas da Pele em Poucas Semanas Sem Gastar com Tratamentos Caros"
+- Subheadline:
+  "Clareador Amazolé com fórmula avançada para manchas, melasma e marcas de acne"
+- Product image placeholder
+- Highlight:
+  "Pagamento somente na entrega (100% seguro)"
+  "Você só paga quando receber"
+- CTA button:
+  "QUERO ELIMINAR MINHAS MANCHAS AGORA"
+  (redirect to WhatsApp)
+
+---
+
+2. SOCIAL PROOF
+
+- Add 3–5 testimonial placeholders (Brazilian names + cities)
+- Example:
+  “Minha pele mudou completamente em 2 semanas!”
+- Include 5-star rating visuals
+- Add:
+  "+ de 1.000 clientes atendidos"
+
+---
+
+3. BENEFITS SECTION
+
+- Bullet points:
+  - Clareia manchas escuras
+  - Reduz marcas de acne
+  - Uniformiza o tom da pele
+  - Resultados visíveis em poucas semanas
+  - Fácil de usar em casa
+
+---
+
+4. OFFER SECTION (VERY IMPORTANT)
+   Create 3 pricing cards:
+
+Option 1:
+"1 Unidade"
+R$ 97
+
+Option 2 (highlight this as BEST SELLER):
+"2 Unidades"
+R$ 147
+Badge: "MAIS VENDIDO"
+
+Option 3:
+"3 Unidades"
+R$ 197
+Badge: "MÁXIMA ECONOMIA"
+
+Each option must have a button:
+"QUERO MEU AMAZOLÉ COM DESCONTO"
+
+---
+
+5. TRUST SECTION
+
+- "Pagamento na entrega"
+- "Sem risco"
+- "Satisfação garantida"
+- "Resultados visíveis ou seu dinheiro de volta"
+
+---
+
+6. FAQ
+   Include questions like:
+
+- Funciona para melasma?
+- Em quanto tempo vejo resultados?
+- Como funciona o pagamento?
+
+Answers must clearly say:
+"Você só paga quando receber o produto na sua casa"
+
+---
+
+7. FINAL CTA
+
+- Big bold section:
+  "Não perca essa oferta exclusiva"
+  "Últimas unidades disponíveis"
+  "Promoção por tempo limitado"
+- Button:
+  "QUERO ELIMINAR MINHAS MANCHAS AGORA"
+
+---
+
+WHATSAPP INTEGRATION:
+All buttons must redirect to:
+https://w.app/p5b20h
+
+With pre-filled messages like:
+
+For 1 unit:
+"Olá, quero comprar 1 unidade do Amazolé"
+
+For 2 units:
+"Olá, quero comprar o kit com 2 unidades do Amazolé (mais vendido)"
+
+For 3 units:
+"Olá, quero comprar o kit com 3 unidades do Amazolé (máxima economia)"
+
+---
+
+TECH:
+
+- Use HTML, CSS, and minimal JavaScript
+- Make it responsive
+- Optimize for mobile performance
+- Use clean, structured code
+
+---
+
+EXTRA CONVERSION ELEMENTS:
+
+- Add urgency and scarcity throughout the page
+- Use visual badges like "OFERTA ESPECIAL" and "MAIS VENDIDO"
+- Highlight savings between options
+- Make buttons large and sticky on mobile
