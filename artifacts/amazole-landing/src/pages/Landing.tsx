@@ -152,11 +152,18 @@ function CTAButton({
     );
   }
 
+  function trackLead() {
+    if (typeof window !== "undefined" && typeof (window as any).fbq === "function") {
+      (window as any).fbq("track", "Lead");
+    }
+  }
+
   return (
     <a
       href={href}
       target="_blank"
       rel="noopener noreferrer"
+      onClick={trackLead}
       className={baseClass}
     >
       {children}
@@ -569,6 +576,7 @@ export default function Landing() {
           href={WA_LINKS.general}
           target="_blank"
           rel="noopener noreferrer"
+          onClick={() => { if (typeof (window as any).fbq === "function") (window as any).fbq("track", "Lead"); }}
           className="flex items-center justify-center gap-2 w-full bg-green-500 hover:bg-green-600 text-white font-bold text-sm uppercase py-4 rounded-2xl shadow-lg transition-transform active:scale-95"
         >
           <svg className="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
@@ -583,6 +591,7 @@ export default function Landing() {
         href={WA_LINKS.general}
         target="_blank"
         rel="noopener noreferrer"
+        onClick={() => { if (typeof (window as any).fbq === "function") (window as any).fbq("track", "Lead"); }}
         className="floating-wa w-16 h-16 bg-green-500 rounded-full flex items-center justify-center shadow-[0_8px_30px_rgb(34,197,94,0.4)] z-50 text-white hover:bg-green-600"
         aria-label="Falar no WhatsApp"
       >
