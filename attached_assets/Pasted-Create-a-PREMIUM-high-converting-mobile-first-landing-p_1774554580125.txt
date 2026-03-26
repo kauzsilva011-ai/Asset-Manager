@@ -1,0 +1,184 @@
+Create a PREMIUM, high-converting, mobile-first landing page for a Brazilian skincare product called "Amazolé Dark Spot Remover".
+
+GOAL:
+Convert visitors into WhatsApp leads with a highly persuasive, professional, and trustworthy design.
+
+LANGUAGE:
+Portuguese (Brazil)
+
+DESIGN STYLE (VERY IMPORTANT):
+
+- Premium skincare brand aesthetic (similar to luxury dermocosmetics)
+- Use elegant fonts (sans-serif + modern clean typography)
+- Color palette: white, beige, soft gold, light pink accents
+- Use shadows, gradients, and soft section transitions
+- Rounded buttons with hover effects
+- Clean spacing and visual hierarchy
+- Sticky CTA button on mobile
+- Add subtle animations (fade-in, hover)
+
+---
+
+HERO SECTION (HIGH IMPACT)
+
+- Headline:
+  "Elimine Manchas da Pele e Recupere Sua Autoestima em Poucas Semanas"
+
+- Subheadline:
+  "O poder do Amazolé para clarear manchas, melasma e marcas de acne sem procedimentos caros"
+
+- Add product image (professional mockup)
+
+- Trust badges:
+  ✔ Dermatologicamente testado
+  ✔ Seguro para todos os tipos de pele
+  ✔ Resultados comprovados
+
+- Payment highlight (VERY VISIBLE):
+  "Pagamento somente na entrega"
+  "Você só paga quando receber"
+
+- CTA button (BIG, highlighted):
+  "QUERO ELIMINAR MINHAS MANCHAS AGORA"
+
+---
+
+SOCIAL PROOF (STRONG)
+
+- Add 5 testimonials with:
+  Name + City (Brasil)
+  Short emotional transformation
+- Example:
+  “Em 15 dias minha pele já estava muito mais clara!”
+- Add star rating (★★★★★)
+- Add:
+  "+ de 1.000 clientes satisfeitos"
+
+---
+
+BEFORE AND AFTER SECTION
+
+- Image placeholders (before/after)
+- Caption:
+  "Resultados reais de clientes"
+
+---
+
+BENEFITS SECTION (VISUAL ICONS)
+
+- Clareia manchas escuras
+- Reduz marcas de acne
+- Uniformiza o tom da pele
+- Resultados visíveis em semanas
+- Aplicação simples e rápida
+
+---
+
+HOW IT WORKS (PROFESSIONAL TOUCH)
+
+- Step 1: Aplicar na área afetada
+- Step 2: Usar diariamente
+- Step 3: Ver resultados progressivos
+
+---
+
+OFFER SECTION (HIGH-CONVERSION PRICING TABLE)
+
+Create 3 premium cards with shadows and highlight:
+
+Card 1:
+"1 Unidade"
+R$ 97,00
+
+Card 2 (MOST IMPORTANT - highlight with border, glow or scale):
+"2 Unidades"
+R$ 147,00
+Badge: "MAIS VENDIDO"
+
+Card 3:
+"3 Unidades"
+R$ 197,00
+Badge: "MÁXIMA ECONOMIA"
+
+Each card must include:
+✔ Frete rápido
+✔ Pagamento na entrega
+✔ Garantia de satisfação
+
+Buttons:
+"QUERO MEU AMAZOLÉ COM DESCONTO"
+
+---
+
+URGENCY + SCARCITY
+
+- "Promoção por tempo limitado"
+- "Últimas unidades disponíveis"
+
+---
+
+TRUST SECTION (VERY IMPORTANT)
+
+- "Compra 100% segura"
+- "Pagamento somente na entrega"
+- "Sem riscos"
+- "Garantia de satisfação"
+
+---
+
+FAQ (PROFESSIONAL)
+
+- Funciona para melasma?
+- Em quanto tempo vejo resultados?
+- Como funciona o pagamento?
+
+Answers must reinforce:
+"Você só paga quando o produto chegar na sua casa"
+
+---
+
+FINAL CTA SECTION (STRONG CLOSE)
+
+- Headline:
+  "Não deixe suas manchas definirem sua autoestima"
+- Subheadline:
+  "Aproveite essa condição especial hoje"
+- CTA:
+  "QUERO ELIMINAR MINHAS MANCHAS AGORA"
+
+---
+
+WHATSAPP INTEGRATION (IMPORTANT)
+All buttons must redirect to:
+https://w.app/p5b20h
+
+Pre-filled messages:
+
+1 unidade:
+"Olá, quero comprar 1 unidade do Amazolé"
+
+2 unidades:
+"Olá, quero comprar o kit com 2 unidades do Amazolé (mais vendido)"
+
+3 unidades:
+"Olá, quero comprar o kit com 3 unidades do Amazolé (máxima economia)"
+
+---
+
+TECH REQUIREMENTS:
+
+- HTML + CSS + minimal JavaScript
+- Fully responsive (mobile priority)
+- Sticky WhatsApp button
+- Smooth scrolling
+- Optimized performance
+- Clean and structured code
+
+---
+
+EXTRA (PRO LEVEL):
+
+- Add floating WhatsApp button
+- Add subtle animation on buttons
+- Highlight savings between plans
+- Make the middle offer visually dominant
