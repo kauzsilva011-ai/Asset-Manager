@@ -1,0 +1,180 @@
+Create a PREMIUM, high-converting, mobile-first landing page for a Brazilian skincare product called "Amazolé Dark Spot Remover".
+
+GOAL:
+Convert visitors into WhatsApp leads with a highly persuasive, professional, and trustworthy design.
+
+LANGUAGE:
+Portuguese (Brazil)
+
+DESIGN STYLE (VERY IMPORTANT):
+
+- Premium skincare brand aesthetic
+- Elegant fonts and clean typography
+- Color palette: white, beige, soft gold, light pink
+- Smooth transitions and soft shadows
+- Rounded buttons with hover effects
+- Sticky CTA on mobile
+
+---
+
+HERO SECTION (HIGH IMPACT)
+
+- Headline:
+  "Elimine Manchas da Pele e Recupere Sua Autoestima em Poucas Semanas"
+
+- Subheadline:
+  "O poder do Amazolé para clarear manchas, melasma e marcas de acne sem procedimentos caros"
+
+- Product image placeholder
+
+- Trust badges:
+  ✔ Dermatologicamente testado
+  ✔ Seguro para todos os tipos de pele
+  ✔ Resultados comprovados
+
+- Payment highlight:
+  "Pagamento somente na entrega"
+  "Você só paga quando receber"
+
+- CTA button (IMPORTANT BEHAVIOR):
+  Text:
+  "QUERO ELIMINAR MINHAS MANCHAS AGORA"
+
+Behavior:
+This button MUST NOT redirect to WhatsApp.
+Instead, it should smoothly scroll down to the OFFER SECTION (pricing section).
+
+Add a small text below the button:
+"Veja as ofertas disponíveis abaixo"
+
+---
+
+SOCIAL PROOF
+
+- 5 testimonials with Brazilian names and cities
+- Star rating (★★★★★)
+- "+ de 1.000 clientes satisfeitos"
+
+---
+
+BEFORE AND AFTER
+
+- Image placeholders
+- Caption:
+  "Resultados reais de clientes"
+
+---
+
+BENEFITS SECTION
+
+- Clareia manchas
+- Reduz acne
+- Uniformiza pele
+- Resultados em semanas
+- Fácil aplicação
+
+---
+
+HOW IT WORKS
+
+- Aplicar
+- Usar diariamente
+- Ver resultados
+
+---
+
+OFFER SECTION (VERY IMPORTANT)
+Add an ID to this section:
+id="oferta"
+
+Create 3 premium pricing cards:
+
+1 Unidade
+R$ 97,00
+
+2 Unidades (highlight)
+R$ 147,00
+Badge: "MAIS VENDIDO"
+
+3 Unidades
+R$ 197,00
+Badge: "MÁXIMA ECONOMIA"
+
+Each card includes:
+✔ Frete rápido
+✔ Pagamento na entrega
+✔ Garantia
+
+Buttons (THESE go to WhatsApp):
+"QUERO MEU AMAZOLÉ COM DESCONTO"
+
+---
+
+SCROLL FUNCTION (IMPORTANT TECH DETAIL)
+
+The first CTA button must scroll to:
+#oferta
+
+Use smooth scroll behavior.
+
+---
+
+URGENCY
+
+- "Promoção por tempo limitado"
+- "Últimas unidades disponíveis"
+
+---
+
+FAQ
+
+- Funciona para melasma?
+- Em quanto tempo vejo resultados?
+- Como funciona o pagamento?
+
+Answer must include:
+"Você só paga quando receber o produto"
+
+---
+
+FINAL CTA
+
+- "Não deixe suas manchas definirem sua autoestima"
+- Button:
+  "QUERO ELIMINAR MINHAS MANCHAS AGORA"
+  (This button can also scroll to #oferta)
+
+---
+
+WHATSAPP INTEGRATION
+All buttons inside pricing cards redirect to:
+https://w.app/p5b20h
+
+Messages:
+
+1 unidade:
+"Olá, quero comprar 1 unidade do Amazolé"
+
+2 unidades:
+"Olá, quero comprar 2 unidades do Amazolé (mais vendido)"
+
+3 unidades:
+"Olá, quero comprar 3 unidades do Amazolé (máxima economia)"
+
+---
+
+TECH:
+
+- HTML, CSS, JS
+- Smooth scroll
+- Responsive
+- Sticky WhatsApp button
+- Clean code
+
+---
+
+EXTRA:
+
+- Highlight middle plan visually
+- Add hover effects
+- Professional spacing

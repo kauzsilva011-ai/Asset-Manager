@@ -8,8 +8,8 @@ function waLink(msg: string) {
 
 const WA_LINKS = {
   one: waLink("Olá, quero comprar 1 unidade do Amazolé"),
-  two: waLink("Olá, quero comprar o kit com 2 unidades do Amazolé (mais vendido)"),
-  three: waLink("Olá, quero comprar o kit com 3 unidades do Amazolé (máxima economia)"),
+  two: waLink("Olá, quero comprar 2 unidades do Amazolé (mais vendido)"),
+  three: waLink("Olá, quero comprar 3 unidades do Amazolé (máxima economia)"),
   general: waLink("Olá, quero eliminar minhas manchas com o Amazolé"),
 };
 
@@ -116,12 +116,14 @@ function CTAButton({
   variant = "primary",
   className = "",
   pulse = false,
+  scrollTo,
 }: {
-  href: string;
+  href?: string;
   children: React.ReactNode;
   variant?: "primary" | "secondary" | "white";
   className?: string;
   pulse?: boolean;
+  scrollTo?: string;
 }) {
   let colors = "";
   if (variant === "primary") {
@@ -133,13 +135,29 @@ function CTAButton({
   }
 
   const pulseClass = pulse ? "cta-pulse" : "";
+  const baseClass = `inline-flex items-center justify-center text-center font-sans font-bold rounded-full px-8 py-4 text-sm md:text-base uppercase tracking-wider transition-all duration-300 active:scale-95 cursor-pointer ${colors} ${pulseClass} ${className}`;
+
+  if (scrollTo) {
+    return (
+      <button
+        onClick={(e) => {
+          e.preventDefault();
+          const el = document.getElementById(scrollTo);
+          if (el) el.scrollIntoView({ behavior: "smooth" });
+        }}
+        className={baseClass}
+      >
+        {children}
+      </button>
+    );
+  }
 
   return (
     <a
       href={href}
       target="_blank"
       rel="noopener noreferrer"
-      className={`inline-flex items-center justify-center text-center font-sans font-bold rounded-full px-8 py-4 text-sm md:text-base uppercase tracking-wider transition-all duration-300 active:scale-95 ${colors} ${pulseClass} ${className}`}
+      className={baseClass}
     >
       {children}
     </a>
@@ -189,7 +207,7 @@ export default function Landing() {
             <img src="/product.jpg" alt="Amazolé Thumbnail" className="w-9 h-9 rounded-full object-cover shadow-sm border border-brand-pink" />
             <span className="text-2xl font-serif font-bold text-brand-rose tracking-tight">AmazoLé</span>
           </div>
-          <a href="#comprar" className="text-sm font-bold text-gray-800 hover:text-brand-rose transition-colors hidden md:block">
+          <a href="#oferta" className="text-sm font-bold text-gray-800 hover:text-brand-rose transition-colors hidden md:block">
             COMPRAR AGORA
           </a>
         </div>
@@ -239,9 +257,12 @@ export default function Landing() {
               </div>
             </div>
 
-            <CTAButton href={WA_LINKS.general} pulse className="w-full md:w-auto text-sm py-5 px-10">
+            <CTAButton scrollTo="oferta" pulse className="w-full md:w-auto text-sm py-5 px-10">
               QUERO ELIMINAR MINHAS MANCHAS AGORA
             </CTAButton>
+            <p className="text-xs text-gray-500 mt-3 text-center md:text-left">
+              Veja as ofertas disponíveis abaixo
+            </p>
           </div>
 
           <div className="order-1 md:order-2 reveal delay-200 relative flex justify-center">
@@ -361,7 +382,7 @@ export default function Landing() {
       </section>
 
       {/* 8. PRICING SECTION */}
-      <section className="py-24 px-4 bg-white" id="comprar">
+      <section className="py-24 px-4 bg-white" id="oferta">
         <div className="max-w-6xl mx-auto reveal">
           <div className="text-center mb-16">
             <h2 className="text-3xl md:text-5xl font-serif font-bold text-gray-900 mb-4">Escolha o seu Tratamento</h2>
@@ -513,7 +534,7 @@ export default function Landing() {
             Aproveite essa condição especial hoje e inicie sua transformação.
           </p>
           
-          <CTAButton href={WA_LINKS.general} variant="white" className="w-full md:w-auto text-lg py-5 px-12" pulse>
+          <CTAButton scrollTo="oferta" variant="white" className="w-full md:w-auto text-lg py-5 px-12" pulse>
             QUERO ELIMINAR MINHAS MANCHAS AGORA
           </CTAButton>
           
